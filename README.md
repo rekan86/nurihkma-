@@ -1,0 +1,2 @@
+# nurihkma-
+selling 
